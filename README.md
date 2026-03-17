@@ -41,3 +41,7 @@
 ### Coffee sales analysis
 -<a href="https://github.com/Donovandonz/Excel--coffee-sales-analysis">Coffee-sales-analysis
 
+---
+
+### Netflix user behavior analysis
+-<a href="https://github.com/Donovandonz/Excel--netflix-behavior-analysis">Netflix-user-behavior-analysis-and-dashboard</a>
